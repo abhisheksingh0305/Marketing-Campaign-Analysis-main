@@ -5,21 +5,6 @@ Aditya Marketing is facing low response rates to their marketing campaigns. The 
 
 To predict customer response to an offer for a specific product or service, enabling targeted marketing strategies and optimizing campaign effectiveness.
 
-###
-![Power BI dashboard](PowerBI-dashboard.JPG)
-
-## Content
-[1. Loading libraries and data](https://github.com/patilkiran123/Marketing-Campaign-Analysis#1-loading-libraries-and-data)  
-[2. Reading data documentation](https://github.com/patilkiran123/Marketing-Campaign-Analysis#2-reading-data-documentation)  
-[3. Exploring data (Exploratory Data Analysis)](https://github.com/patilkiran123/Marketing-Campaign-Analysis#3-exploring-data-exploratory-data-analysis)  
--3.1 Univariate data analysis  
--3.2 Bivariate data analysis  
-[4. Data Preparation and Splitting](https://github.com/patilkiran123/Marketing-Campaign-Analysis#4-data-preparation-and-splitting)  
-[5. Model Selection and Training](https://github.com/patilkiran123/Marketing-Campaign-Analysis#5-model-selection-and-training)  
-[6. Evaluating Model Performance](https://github.com/patilkiran123/Marketing-Campaign-Analysis#6-evaluating--model-performance)  
-[7. Conclusion](https://github.com/patilkiran123/Marketing-Campaign-Analysis#7-conclusion)  
-[8. Deployment phase](https://github.com/patilkiran123/Marketing-Campaign-Analysis#8-deployment-phase)  
-___
 ### 1. Loading libraries and data
 ```
 import numpy as np
@@ -98,7 +83,6 @@ As we are not only conducting exploratory data analysis (EDA) but also developin
 
 By exploring these associations, we can gain insights into the influence of marital status, education level, and their combined impact on the response variable. This analysis will contribute to our understanding of the factors that potentially influence customer responses and guide our modeling efforts.
 
-~~3.3 Multivariate data analysis~~
 ___
 ### 4. Data Preparation and Splitting   
 4.1 Data Preparation: Clean and preprocess the collected data to make it suitable for analysis. This step involves handling missing values, dealing with outliers, encoding categorical variables, scaling or normalizing features, and any other necessary transformations.  
